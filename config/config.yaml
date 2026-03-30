@@ -1,0 +1,16 @@
+can:
+  backend: hcan
+  can_fd: false
+  bitrate: 1000000
+  data_bitrate: 1000000
+  poll_timeout_ms: 100
+  device_index: 0
+  channel_index: 0
+  channel_name: can0
+
+dronecan:
+  master_node_id: 126
+
+backend_server:
+  command_endpoint: auto
+  telemetry_endpoint: auto
